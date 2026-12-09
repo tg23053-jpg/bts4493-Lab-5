@@ -22,7 +22,7 @@ class TestCode(unittest.TestCase):
         self.assertEqual(greeting("Ali"), "Hello, Ali!")
 
     def test_page_has_heading(self):
-        html = Path("site/index.html").read_text()
+        html : Path("site/index.html").read_text()
         self.assertIn("<h1>", html)
 
 
